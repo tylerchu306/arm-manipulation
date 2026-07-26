@@ -1,0 +1,7 @@
+viewer open. Grasping in real time — orbit with mouse. Close window to quit.
+  1_approach: obj_z=0.0144
+  2_engage: obj_z=0.0136
+  3_close: obj_z=0.0139
+  4_lift: obj_z=0.1050
+  5_hold: obj_z=0.0935
+sequence done — viewer stays open. Close the window to exit.
