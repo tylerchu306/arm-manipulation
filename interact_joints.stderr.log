@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\Admin\arm-manipulation\scripts\interact_joints.py", line 89, in <module>
+    main()
+  File "C:\Users\Admin\arm-manipulation\scripts\interact_joints.py", line 84, in main
+    time.sleep(1.0 / FPS)
+KeyboardInterrupt

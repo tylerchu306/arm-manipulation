@@ -1,0 +1,19 @@
+Joint demo started. Close the viewer to stop.
+shoulder_pan: +
+shoulder_pan: -
+shoulder_pan: home
+shoulder_lift: +
+shoulder_lift: -
+shoulder_lift: home
+elbow_flex: +
+elbow_flex: -
+elbow_flex: home
+wrist_flex: +
+wrist_flex: -
+wrist_flex: home
+wrist_roll: +
+wrist_roll: -
+wrist_roll: home
+gripper: close
+gripper: open
+Joint demo complete. Close the viewer to exit.
